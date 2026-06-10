@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+data/X.npy
+data/y.npy
+data/X_test.npy
+data/y_test.npy
+data/processed/
+data/raw/
+models/*.h5
+.vscode/
